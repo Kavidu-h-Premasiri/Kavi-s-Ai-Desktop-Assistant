@@ -2,6 +2,7 @@ import text_to_speech
 import speech_to_text
 import datetime
 import webbrowser
+import os
 
 # Main function to handle user input
 def Action(data):
@@ -16,6 +17,10 @@ def Action(data):
     if "what is your name" in user_data or "what's your name" in user_data or "may i have your name" in user_data or "could you tell me your name" in user_data or "who are you" in user_data or "your name" in user_data or "who am i talking to" in user_data or "and you are" in user_data or "may i ask your name" in user_data or "could i know your name" in user_data or "may i know your name, please" in user_data or "would you mind telling me your name" in user_data or "hi i don't think we've met. what's your name" in user_data or "who do i have the pleasure of speaking with" in user_data or "name, please" in user_data or "what should i call you" in user_data or "what do people call you" in user_data or "how should i address you" in user_data or "and who might you be" in user_data:
         text_to_speech.text_to_speech("My name is Ai Kavidu H Premasiri")
         return "My name is Ai Kavidu H Premasiri"
+    
+    elif "open vs code" in user_data or "open visual studio code" in user_data:
+         os.startfile(r"C:\Users\LENOVO\AppData\Local\Programs\Microsoft VS Code\Code.exe")
+         return "Opening Visual studio code"
     
     elif "open youtube" in user_data:
          webbrowser.open("https://www.youtube.com")
