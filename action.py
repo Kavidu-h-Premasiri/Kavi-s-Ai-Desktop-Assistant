@@ -27,10 +27,6 @@ def Action(data):
          text_to_speech.text_to_speech("I opened youtube for you")
          return "I opened youtube for you"
 
-    elif "hello" in user_data or "hey" in user_data or "hay" in user_data or "hey there" in user_data or "hi there" in user_data or "yo" in user_data or "hi hi" in user_data or "hay hay" in user_data or "what's up" in user_data:
-        text_to_speech.text_to_speech("Hello, how can I help you?")
-        return "Hello, how can I help you?"
-
     elif "what is the time now" in user_data or "what time is it" in user_data or "tell me the time" in user_data or "do you know the time" in user_data or "time please" in user_data or "what's the time" in user_data or "can you tell me the time" in user_data or "do you have the time" in user_data:
         # Properly format time as string
         current_time = datetime.datetime.now()
@@ -91,7 +87,9 @@ def Action(data):
             text_to_speech.text_to_speech("I have a strong problem-solving mindset and love tackling challenges head-on. I'm a hands-on, practical developer who enjoys building real-world applications. I think systematically to solve complex problems and I'm a persistent learner, always improving my skills. I also balance academic knowledge with practical development experience, which helps me deliver solutions that actually work.")
             return "I have a strong problem-solving mindset and love tackling challenges head-on. I'm a hands-on, practical developer who enjoys building real-world applications. I think systematically to solve complex problems and I'm a persistent learner, always improving my skills. I also balance academic knowledge with practical development experience, which helps me deliver solutions that actually work."
 
-    
+    elif "hello" in user_data or "hey" in user_data or "hay" in user_data or "hey there" in user_data or "hi there" in user_data or "yo" in user_data or "hi hi" in user_data or "hay hay" in user_data or "what's up" in user_data:
+        text_to_speech.text_to_speech("Hello, how can I help you?")
+        return "Hello, how can I help you?"
 
     else:
         # Default response if command is unknown
